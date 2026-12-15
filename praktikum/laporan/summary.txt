@@ -1,0 +1,32 @@
+LAPORAN ANALISIS DATA
+Sumber data      : data_penjualan.csv
+Baris awal       : 245
+Missing values   : 10 (diimputasi median / dibuang)
+Baris duplikat   : 5 (dibuang)
+Baris bersih     : 240
+
+Statistik deskriptif:
+       Jumlah  Harga_Satuan  Total_Pendapatan
+count  240.00        240.00            240.00
+mean     5.91     949954.17        5689783.33
+std      3.12    1287109.37        9544934.29
+min      1.00      15000.00          59000.00
+25%      3.00     115250.00         645750.00
+50%      6.00     384500.00        1914000.00
+75%      9.00     996500.00        5208750.00
+max     11.00    4880000.00       53009000.00
+
+Matriks korelasi:
+                  Jumlah  Harga_Satuan  Total_Pendapatan
+Jumlah              1.00          0.03              0.35
+Harga_Satuan        0.03          1.00              0.83
+Total_Pendapatan    0.35          0.83              1.00
+
+Total Total_Pendapatan per Kategori:
+Kategori
+Elektronik      1.106413e+09
+Rumah Tangga    1.619330e+08
+Pakaian         6.981300e+07
+Makanan         2.738900e+07
+
+File laporan visual: heatmap_korelasi.png, pairplot.png, bar_agregasi.png
